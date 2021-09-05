@@ -7,3 +7,4 @@
   - [Karma (Bart)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Karma-(Bart))
   - [Laurent Pomeroy (Karen)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Laurent-Pomeroy-(Karen))
   - [Luneair (Lucian)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Luneair-(Lucian))
+  - [Olga Codorn (bbd apalkow)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Olga-Codorn-(bbd-apalkow))
