@@ -1,3 +1,5 @@
+# Daddy's Hobby DnD Wiki
+
 ## Characters
 
 * [Dr. Garbiella Vaganee](Dr.-Garbiella-Vaganee)
