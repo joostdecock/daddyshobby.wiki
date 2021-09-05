@@ -4,3 +4,5 @@
   - [Roxy Feathertouch](https://github.com/joostdecock/daddyshobby/wiki/%5Bcharacter%5D-Roxy-Feathertouch)
 - Players
   - [Gyrahor Kirin Amarillis (Fatalwa)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Gyrahor-Kirin-Amarillis-(Fatalwa))
+  - [Karma (Bart)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Karma-(Bart))
+  - [Laurent Pomeroy (Karen)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Laurent-Pomeroy-(Karen))
