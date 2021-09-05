@@ -1,0 +1,6 @@
+- Characters
+  - [Dr. Garbiella Vaganee](https://github.com/joostdecock/daddyshobby/wiki/%5Bcharacter%5D-Dr.-Garbiella-Vaganee)
+  - [Nimble Paws](https://github.com/joostdecock/daddyshobby/wiki/%5Bcharacter%5D-Nimble-Paws)
+  - [Roxy Feathertouch](https://github.com/joostdecock/daddyshobby/wiki/%5Bcharacter%5D-Roxy-Feathertouch)
+- Players
+  - [Gyrahor Kirin Amarillis (Fatalwa)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Gyrahor-Kirin-Amarillis-(Fatalwa))
