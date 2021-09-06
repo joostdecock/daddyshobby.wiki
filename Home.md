@@ -7,8 +7,8 @@
   - [Roxy Feathertouch](https://github.com/joostdecock/daddyshobby/wiki/%5Bcharacter%5D-Roxy-Feathertouch)
 
 ### Players
-  - [Gyrahor Kirin Amarillis (Fatalwa)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Gyrahor-Kirin-Amarillis-(Morgan))
+  - [Gyrahor Kirin Amarillis (Morgan)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Gyrahor-Kirin-Amarillis-(Morgan))
   - [Karma (Bart)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Karma-(Bart))
   - [Laurent Pomeroy (Karen)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Laurent-Pomeroy-(Karen))
   - [Luneair (Lucian)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Luneair-(Lucian))
-  - [Olga Codorn (bbd apalkow)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Olga-Codorn-(Maya))
+  - [Olga Codorn (Maya)](https://github.com/joostdecock/daddyshobby/wiki/%5Bplayer%5D-Olga-Codorn-(Maya))
