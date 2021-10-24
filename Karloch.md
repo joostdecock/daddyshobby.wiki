@@ -1,8 +1,10 @@
+![](https://discord.com/channels/761844460622446612/761844460622446615)
+
 Karloch was a fifth level druid driven to madness in the service of an unknown master. 
 Otis Sabatucci let the group know (by adorable rat messenger) that the man who had bought the giant rats from him had returned.
 When the group saw him he was working to collect snakes that he was told by the master to do and muttering that the whispers were too loud.
 
-When he saw the group, he analysed them with the use of his apparently empty eye socket and addressed each one of the PCs. Some of what he said included
+When he saw the group, he analysed them with the use of his apparently empty eye socket and addressed each one of the PCs. Some of what he said included:
 
 I see you, I see you all perfectly.  
 The thief: such a liar with so many secrets. Dark and hidden even to yourself. Indeed, HE approves.  
