@@ -1,4 +1,4 @@
-![](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/2a45858f-cf10-4bfa-8042-e72af793d923/d77sri8-26f5dd7b-070a-4baa-a974-f265a06c896a.jpg/v1/fill/w_1024,h_1465,q_75,strp/clemio_by_antoniodeluca_d77sri8-fullview.jpg?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7ImhlaWdodCI6Ijw9MTQ2NSIsInBhdGgiOiJcL2ZcLzJhNDU4NThmLWNmMTAtNGJmYS04MDQyLWU3MmFmNzkzZDkyM1wvZDc3c3JpOC0yNmY1ZGQ3Yi0wNzBhLTRiYWEtYTk3NC1mMjY1YTA2Yzg5NmEuanBnIiwid2lkdGgiOiI8PTEwMjQifV1dLCJhdWQiOlsidXJuOnNlcnZpY2U6aW1hZ2Uub3BlcmF0aW9ucyJdfQ.RUX0Oqo2Ikd8f7LOvR4HzrMOXHxyUKnu7yA5fbx9AAE)
+<img src="https://2.bp.blogspot.com/-ZryWtS8geho/Uw5qIblu00I/AAAAAAABRD0/HU6cPtyQ9Xw/s1600/002-beautiful-digital-illustrations-antonio-de-luca.jpg" width="300" align="right">
 
 Karloch was a fifth level druid driven to madness in the service of an unknown master. 
 Otis Sabatucci let the group know (by adorable rat messenger) that the man who had bought the giant rats from him had returned.
